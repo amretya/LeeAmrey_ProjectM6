@@ -1,0 +1,18 @@
+{
+  "model": "rf",
+  "pr_auc_test": 0.8064537064919144,
+  "threshold": 0.43665667166416794,
+  "accuracy_test": 0.9330143540669856,
+  "f1_test": 0.8333333333333334,
+  "confusion_matrix": [
+    [
+      160,
+      7
+    ],
+    [
+      7,
+      35
+    ]
+  ],
+  "class_report": "              precision    recall  f1-score   support\n\n     Low/Med       0.96      0.96      0.96       167\n        High       0.83      0.83      0.83        42\n\n    accuracy                           0.93       209\n   macro avg       0.90      0.90      0.90       209\nweighted avg       0.93      0.93      0.93       209\n"
+}
